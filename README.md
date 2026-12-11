@@ -20,6 +20,14 @@ _Beatrice Prampolini, Anthony Giton, Sofia Frassineti, Paul Benitez-Aguirre, Fer
 
 Manuscript accepted in Scientific Reports
 
+### body-comp-phenotyping
+
+Body Composition and Cardiovascular Adaptations in the Young: The ALSPAC in London Study
+
+_Valerie Mok, Priyanka Iyer, Alicja Rapala, Siana Jones, Marietta Charakida, Frida Dangardt, Vivek Muthurangu, Naveed Sattar, Kaitlin Wade, Nicholas J Timpson, Alun D Hughes, John E Deanfield, and Scott T Chiesa_
+
+Published in Frontiers in Physiology 2026
+
 ### CMR-ECGi
 
 Technical development and feasibility of a reusable vest to integrate cardiovascular magnetic resonance with electrocardiographic imaging
