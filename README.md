@@ -18,7 +18,8 @@ Effect of statins and ACE inhibitors on the adolescent metabolome in type 1 diab
 
 _Beatrice Prampolini, Anthony Giton, Sofia Frassineti, Paul Benitez-Aguirre, Fergus J Cameron, Maria Craig, Jennifer J Couper, Elizabeth A Davis, R Neil Dalton, Denis Daneman, John E Deanfield, Kim C Donaghue, Tim W Jones, Farid H Mahmud, Sally M Marshall, H Andrew Neil, M Loredana Marcovecchio*, and Scott T Chiesa* on behalf of the Adolescent Type 1 Diabetes cardio-renal Intervention Trial (AdDIT) Study Group_
 
-Manuscript accepted in Scientific Reports
+Published in Scientific Reports
+doi: 10.1038/s41598-026-50044-w
 
 ### body-comp-phenotyping
 
@@ -26,7 +27,8 @@ Body Composition and Cardiovascular Adaptations in the Young: The ALSPAC in Lond
 
 _Valerie Mok, Priyanka Iyer, Alicja Rapala, Siana Jones, Marietta Charakida, Frida Dangardt, Vivek Muthurangu, Naveed Sattar, Kaitlin Wade, Nicholas J Timpson, Alun D Hughes, John E Deanfield, and Scott T Chiesa_
 
-Published in Frontiers in Physiology 2026
+Published in Frontiers in Physiol 2026
+doi: 10.3389/fphys.2026.2001802
 
 ### CMR-ECGi
 
@@ -79,7 +81,8 @@ Early-life blood pressure and midlife brain and cognitive health: tests in two b
 
 _Mayibongwe Mugoba, Renate M. Houts, Annchen R. Knodt, Reremoana F. Theodore, Richie Poulton, Ahmad R. Hariri, Avshalom Caspi, Terrie E. Moffitt, and Scott T. Chiesa_
 
-Manuscript accepted in Brain Communications
+Published in Brain Communications 2026
+doi: 10.1093/braincomms/fcag172
 
 ### lifecourse-MR-brain
 
