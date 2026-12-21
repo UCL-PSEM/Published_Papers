@@ -4,7 +4,7 @@ _Valerie Mok*, Priyanka Iyer*, Alicja Rapala, Siana Jones, Marietta Charakida, F
 
 Stata code for manuscript investigating associations between body composition and cardiovascular adaptations in the ALSPAC in London cohort.
 
-Manuscript published in Frontiers in Physiology.
+Manuscript published in Frontiers in Physiology - DOI:10.3389/fphys.2026.2001802
 
 ## ABSTRACT 
 
